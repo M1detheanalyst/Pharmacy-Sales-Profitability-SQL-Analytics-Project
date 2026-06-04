@@ -462,8 +462,7 @@ The following calculated metrics appear consistently throughout the views:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/pharmacy-sales-profitability.git
-   cd pharmacy-sales-profitability
+   git clone https://github.com/M1deTheAnalyst/Pharmacy-Sales-Profitability-SQL-Analytics-Project.git
    ```
 
 2. **Create a new database**
