@@ -1,6 +1,6 @@
 # Pharmacy Sales & Profitability SQL Analytics Project
 
-A end-to-end SQL analytics project built on a star-schema data warehouse to analyse sales performance, product profitability, and pharmacy operations across multiple countries and regions.
+A SQL analytics project using a relational PostgreSQL database designed to store the pharmacy sales dataset and support analysis of sales performance, product profitability, and pharmacy operations across multiple countries and regions.
 
 ---
 
@@ -19,7 +19,7 @@ A end-to-end SQL analytics project built on a star-schema data warehouse to anal
 
 ## Project Overview
 
-This project models and analyses pharmacy sales data using a **star schema** a classic data warehousing pattern that separates transactional facts from descriptive dimensions. The SQL file covers:
+This project models and analyses pharmacy sales data using a relational PostgreSQL database with a **star schema** that separates transactional facts from descriptive dimensions. The SQL file covers:
 
 - **Schema Design:** dimension and fact table creation with appropriate primary and foreign keys
 - **Analytical Views:** 18 purpose-built views answering real business questions across revenue, margin, promotions, product type, store size, and geography
@@ -496,7 +496,7 @@ The following calculated metrics appear consistently throughout the views:
 ## Technologies Used
 
 - **SQL (PostgreSQL):** schema design, view creation, and all analytical logic
-- **Star Schema:** data warehousing design pattern for efficient querying
+- **Star Schema:** relational model that groups measures in fact tables and context in dimension tables
 - **Aggregate Functions:** `SUM`, `ROUND`, `NULLIF` for KPI computation
 - **Conditional Aggregation:** `CASE WHEN` for promo analysis and YoY comparisons
 - **Window / Date Functions:** `EXTRACT(YEAR FROM CURRENT_DATE)` for prior-year comparisons
@@ -534,6 +534,6 @@ pharmacy-sales-profitability/
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/M1deTheAnalyst)
 [![X](https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/M1deTheAnalyst)
 
-Built as a SQL data analytics project to demonstrate end-to-end data warehouse design and business intelligence querying in a pharmacy retail context.
+Built to demonstrate relational database design and SQL analysis of pharmacy sales and profitability.
 
 ---
